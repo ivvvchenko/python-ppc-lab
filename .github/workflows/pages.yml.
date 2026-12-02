@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+secrets/
+*.json.key
+service_account*.json
+google-ads.yaml
+.streamlit/secrets.toml
+output/
+instance/
+*.db
