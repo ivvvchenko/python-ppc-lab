@@ -1,0 +1,77 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Product 1",
+      "price": 371.02,
+      "category": "lighting",
+      "stock": 35
+    },
+    {
+      "id": 2,
+      "title": "Product 2",
+      "price": 332.42,
+      "category": "decor",
+      "stock": 44
+    },
+    {
+      "id": 3,
+      "title": "Product 3",
+      "price": 487.2,
+      "category": "furniture",
+      "stock": 2
+    },
+    {
+      "id": 4,
+      "title": "Product 4",
+      "price": 78.82,
+      "category": "decor",
+      "stock": 4
+    },
+    {
+      "id": 5,
+      "title": "Product 5",
+      "price": 44.15,
+      "category": "furniture",
+      "stock": 15
+    },
+    {
+      "id": 6,
+      "title": "Product 6",
+      "price": 402.39,
+      "category": "furniture",
+      "stock": 41
+    },
+    {
+      "id": 7,
+      "title": "Product 7",
+      "price": 32.14,
+      "category": "furniture",
+      "stock": 59
+    },
+    {
+      "id": 8,
+      "title": "Product 8",
+      "price": 219.36,
+      "category": "decor",
+      "stock": 62
+    },
+    {
+      "id": 9,
+      "title": "Product 9",
+      "price": 471.01,
+      "category": "decor",
+      "stock": 22
+    },
+    {
+      "id": 10,
+      "title": "Product 10",
+      "price": 492.38,
+      "category": "lighting",
+      "stock": 30
+    }
+  ],
+  "total": 30,
+  "skip": 0,
+  "limit": 10
+}

@@ -1,0 +1,850 @@
+date,campaign,campaign_type,impressions,clicks,cost,conversions,conv_value
+2026-07-01,Search | Brand,Search,2696,608,583.42,28.86,12277.15
+2026-07-01,Search | Standing Desks,Search,9435,597,1166.25,15.71,8704.36
+2026-07-01,Search | Office Chairs,Search,7615,419,601.52,8.72,2482.48
+2026-07-01,Search | Competitors,Search,2856,148,389.87,1.47,716.62
+2026-07-01,PMax | All Products,Performance Max,22066,483,479.07,8.29,3524.31
+2026-07-01,Shopping | Desks,Shopping,13109,136,113.02,1.45,756.87
+2026-07-01,Display | Remarketing,Display,52733,172,81.17,0.7,302.62
+2026-07-02,Search | Brand,Search,2808,582,612.2,33.23,16207.06
+2026-07-02,Search | Standing Desks,Search,8845,594,1111.49,17.16,9120.33
+2026-07-02,Search | Office Chairs,Search,7930,441,587.43,7.36,1905.71
+2026-07-02,Search | Competitors,Search,2780,115,301.35,1.06,530.36
+2026-07-02,PMax | All Products,Performance Max,20264,450,416.23,5.08,2293.41
+2026-07-02,Shopping | Desks,Shopping,13726,154,129.07,1.82,889.73
+2026-07-02,Display | Remarketing,Display,51580,158,66.31,0.68,260.88
+2026-07-03,Search | Brand,Search,2491,679,698.85,38.33,17509.84
+2026-07-03,Search | Standing Desks,Search,7988,540,902.83,14.22,6675.89
+2026-07-03,Search | Office Chairs,Search,7425,417,524.03,9.04,2679.91
+2026-07-03,Search | Competitors,Search,3659,163,404.96,1.31,561.21
+2026-07-03,PMax | All Products,Performance Max,20099,410,351.39,4.78,2120.86
+2026-07-03,Shopping | Desks,Shopping,16081,221,164.97,1.81,948.15
+2026-07-03,Display | Remarketing,Display,47306,176,85.34,0.72,297.64
+2026-07-04,Search | Brand,Search,1798,401,449.85,33.08,14075.78
+2026-07-04,Search | Standing Desks,Search,8638,527,926.69,20.1,9164.92
+2026-07-04,Search | Office Chairs,Search,6237,336,433.28,7.65,2119.82
+2026-07-04,Search | Competitors,Search,2096,61,166.55,0.54,261.16
+2026-07-04,PMax | All Products,Performance Max,19243,434,424.86,8.01,3507.99
+2026-07-04,Shopping | Desks,Shopping,9807,94,74.26,1.05,619.77
+2026-07-04,Display | Remarketing,Display,35671,130,59.9,0.67,283.96
+2026-07-05,Search | Brand,Search,2203,449,453.51,23.0,9342.57
+2026-07-05,Search | Standing Desks,Search,8582,481,920.81,11.46,5489.83
+2026-07-05,Search | Office Chairs,Search,6371,399,547.87,8.65,2250.71
+2026-07-05,Search | Competitors,Search,2458,123,312.85,1.05,426.32
+2026-07-05,PMax | All Products,Performance Max,15349,307,278.6,2.92,1235.34
+2026-07-05,Shopping | Desks,Shopping,10014,119,94.57,1.04,458.03
+2026-07-05,Display | Remarketing,Display,52676,169,74.11,0.72,359.47
+2026-07-06,Search | Brand,Search,2326,581,622.49,34.03,12456.62
+2026-07-06,Search | Standing Desks,Search,9594,591,1130.04,18.44,9270.78
+2026-07-06,Search | Office Chairs,Search,7565,412,677.3,12.61,4279.99
+2026-07-06,Search | Competitors,Search,3270,128,319.71,1.43,689.99
+2026-07-06,PMax | All Products,Performance Max,22409,451,436.43,6.37,2660.23
+2026-07-06,Shopping | Desks,Shopping,14426,169,112.97,1.94,1007.02
+2026-07-06,Display | Remarketing,Display,54277,193,98.01,0.59,270.16
+2026-07-07,Search | Brand,Search,2521,631,760.23,42.05,21001.42
+2026-07-07,Search | Standing Desks,Search,11387,740,1450.69,18.24,9089.08
+2026-07-07,Search | Office Chairs,Search,6680,382,508.86,9.9,3094.87
+2026-07-07,Search | Competitors,Search,3891,194,582.25,1.96,859.01
+2026-07-07,PMax | All Products,Performance Max,18759,424,411.69,7.31,3340.6
+2026-07-07,Shopping | Desks,Shopping,11111,141,108.23,1.88,818.54
+2026-07-07,Display | Remarketing,Display,62625,222,105.76,1.08,464.29
+2026-07-08,Search | Brand,Search,2701,671,730.26,43.14,20024.02
+2026-07-08,Search | Standing Desks,Search,8720,578,1134.41,15.06,8514.25
+2026-07-08,Search | Office Chairs,Search,8062,445,592.18,6.52,2219.82
+2026-07-08,Search | Competitors,Search,2964,121,299.29,0.82,355.98
+2026-07-08,PMax | All Products,Performance Max,22366,476,384.68,6.73,2760.54
+2026-07-08,Shopping | Desks,Shopping,15480,173,140.64,2.28,1083.68
+2026-07-08,Display | Remarketing,Display,51416,167,77.94,0.64,265.66
+2026-07-09,Search | Brand,Search,2906,585,546.52,31.07,14064.95
+2026-07-09,Search | Standing Desks,Search,9582,610,1123.05,20.24,10111.53
+2026-07-09,Search | Office Chairs,Search,6588,326,429.21,7.91,2724.62
+2026-07-09,Search | Competitors,Search,2657,99,264.86,0.64,330.06
+2026-07-09,PMax | All Products,Performance Max,19759,444,434.63,6.01,2670.65
+2026-07-09,Shopping | Desks,Shopping,15322,201,173.27,2.27,1294.2
+2026-07-09,Display | Remarketing,Display,55090,194,100.96,0.79,337.16
+2026-07-10,Search | Brand,Search,2997,682,766.87,35.22,12618.41
+2026-07-10,Search | Standing Desks,Search,7743,424,898.32,13.45,6047.06
+2026-07-10,Search | Office Chairs,Search,7606,415,585.07,8.2,2644.93
+2026-07-10,Search | Competitors,Search,2738,114,340.28,1.04,518.03
+2026-07-10,PMax | All Products,Performance Max,21134,433,387.55,6.83,3273.58
+2026-07-10,Shopping | Desks,Shopping,15353,189,161.43,1.63,803.86
+2026-07-10,Display | Remarketing,Display,41493,138,59.05,0.42,131.14
+2026-07-11,Search | Brand,Search,1927,544,618.2,24.64,10045.64
+2026-07-11,Search | Standing Desks,Search,7849,473,916.96,10.86,5880.67
+2026-07-11,Search | Office Chairs,Search,6929,344,450.23,9.39,2759.14
+2026-07-11,Search | Competitors,Search,2530,119,311.37,1.16,466.18
+2026-07-11,PMax | All Products,Performance Max,17943,374,336.27,3.87,1532.13
+2026-07-11,Shopping | Desks,Shopping,11823,133,111.8,1.8,954.04
+2026-07-11,Display | Remarketing,Display,44001,172,75.75,0.6,227.28
+2026-07-12,Search | Brand,Search,1775,384,423.91,20.07,9223.4
+2026-07-12,Search | Standing Desks,Search,8488,559,1047.85,11.2,5506.44
+2026-07-12,Search | Office Chairs,Search,5889,300,444.71,7.89,2231.04
+2026-07-12,Search | Competitors,Search,2566,103,257.99,1.05,602.6
+2026-07-12,PMax | All Products,Performance Max,14453,284,247.67,4.16,2146.15
+2026-07-12,Shopping | Desks,Shopping,9426,108,91.46,1.35,576.53
+2026-07-12,Display | Remarketing,Display,43848,137,58.96,0.6,271.98
+2026-07-13,Search | Brand,Search,2792,583,651.95,27.07,11888.34
+2026-07-13,Search | Standing Desks,Search,9053,500,886.09,16.88,7995.4
+2026-07-13,Search | Office Chairs,Search,7355,451,586.53,8.79,2921.23
+2026-07-13,Search | Competitors,Search,2784,91,238.83,0.58,264.27
+2026-07-13,PMax | All Products,Performance Max,20650,435,428.7,4.65,2144.31
+2026-07-13,Shopping | Desks,Shopping,18878,243,202.96,2.14,1109.49
+2026-07-13,Display | Remarketing,Display,50498,200,83.31,0.89,385.93
+2026-07-14,Search | Brand,Search,2387,584,570.65,34.93,13404.67
+2026-07-14,Search | Standing Desks,Search,9585,590,1128.96,13.96,5346.94
+2026-07-14,Search | Office Chairs,Search,8062,461,659.85,10.31,3794.3
+2026-07-14,Search | Competitors,Search,3322,145,409.01,1.63,727.18
+2026-07-14,PMax | All Products,Performance Max,20313,438,402.95,5.68,2520.33
+2026-07-14,Shopping | Desks,Shopping,14348,228,172.68,1.8,833.67
+2026-07-14,Display | Remarketing,Display,47485,174,72.85,0.69,321.86
+2026-07-15,Search | Brand,Search,2360,528,607.73,31.6,14236.7
+2026-07-15,Search | Standing Desks,Search,8834,558,925.28,16.41,7842.82
+2026-07-15,Search | Office Chairs,Search,6500,362,440.09,6.44,2161.43
+2026-07-15,Search | Competitors,Search,3273,134,373.32,1.22,605.74
+2026-07-15,PMax | All Products,Performance Max,20956,442,444.3,4.62,1586.77
+2026-07-15,Shopping | Desks,Shopping,16689,222,178.84,3.15,1922.87
+2026-07-15,Display | Remarketing,Display,56466,206,90.78,0.69,355.69
+2026-07-16,Search | Brand,Search,3292,855,983.57,55.55,26436.6
+2026-07-16,Search | Standing Desks,Search,10810,715,1167.49,18.87,8835.31
+2026-07-16,Search | Office Chairs,Search,6311,375,515.38,10.04,2915.11
+2026-07-16,Search | Competitors,Search,3246,117,288.37,1.04,484.92
+2026-07-16,PMax | All Products,Performance Max,26632,565,538.41,7.63,2944.31
+2026-07-16,Shopping | Desks,Shopping,14554,180,148.0,1.57,790.94
+2026-07-16,Display | Remarketing,Display,59896,247,104.77,0.81,352.13
+2026-07-17,Search | Brand,Search,2785,743,749.13,42.09,18066.02
+2026-07-17,Search | Standing Desks,Search,9791,594,1051.63,16.33,7764.85
+2026-07-17,Search | Office Chairs,Search,7589,404,557.68,6.88,1614.59
+2026-07-17,Search | Competitors,Search,2537,107,314.53,0.6,293.39
+2026-07-17,PMax | All Products,Performance Max,25925,490,514.42,9.55,3970.84
+2026-07-17,Shopping | Desks,Shopping,18654,232,231.86,3.25,1544.32
+2026-07-17,Display | Remarketing,Display,59791,217,97.86,0.91,382.73
+2026-07-18,Search | Brand,Search,2164,518,531.95,23.97,10008.77
+2026-07-18,Search | Standing Desks,Search,7915,468,841.48,10.95,5395.06
+2026-07-18,Search | Office Chairs,Search,5952,323,435.67,6.52,1871.35
+2026-07-18,Search | Competitors,Search,2470,136,374.7,1.53,688.74
+2026-07-18,PMax | All Products,Performance Max,12436,239,220.65,3.37,1404.62
+2026-07-18,Shopping | Desks,Shopping,13149,146,104.9,1.88,968.68
+2026-07-18,Display | Remarketing,Display,40848,183,82.75,0.6,233.75
+2026-07-19,Search | Brand,Search,2183,532,634.59,41.34,18306.78
+2026-07-19,Search | Standing Desks,Search,9241,461,860.0,10.81,5262.77
+2026-07-19,Search | Office Chairs,Search,7226,405,549.66,8.51,2581.06
+2026-07-19,Search | Competitors,Search,2854,127,316.36,1.13,583.46
+2026-07-19,PMax | All Products,Performance Max,18656,393,406.07,5.8,2406.85
+2026-07-19,Shopping | Desks,Shopping,12087,124,87.93,1.61,861.26
+2026-07-19,Display | Remarketing,Display,36216,115,60.55,0.46,201.25
+2026-07-20,Search | Brand,Search,3245,786,862.45,36.89,15102.45
+2026-07-20,Search | Standing Desks,Search,9216,616,1131.16,16.67,8776.65
+2026-07-20,Search | Office Chairs,Search,6565,333,407.1,7.57,2299.42
+2026-07-20,Search | Competitors,Search,2652,103,284.62,0.88,394.11
+2026-07-20,PMax | All Products,Performance Max,23966,556,524.16,8.29,3848.8
+2026-07-20,Shopping | Desks,Shopping,15124,184,139.87,2.05,1113.92
+2026-07-20,Display | Remarketing,Display,53476,173,71.4,0.9,359.54
+2026-07-21,Search | Brand,Search,2194,517,557.9,29.2,13048.05
+2026-07-21,Search | Standing Desks,Search,10509,655,1045.51,15.95,6348.64
+2026-07-21,Search | Office Chairs,Search,7444,389,532.66,7.47,2273.99
+2026-07-21,Search | Competitors,Search,2995,107,305.66,1.09,465.65
+2026-07-21,PMax | All Products,Performance Max,24299,565,505.42,7.18,3259.55
+2026-07-21,Shopping | Desks,Shopping,13310,177,143.09,2.29,1181.8
+2026-07-21,Display | Remarketing,Display,56469,183,89.14,0.65,271.36
+2026-07-22,Search | Brand,Search,2356,592,642.29,29.06,11928.53
+2026-07-22,Search | Standing Desks,Search,8345,472,1062.96,11.04,6308.25
+2026-07-22,Search | Office Chairs,Search,7643,408,555.07,7.96,2007.21
+2026-07-22,Search | Competitors,Search,2655,118,318.79,1.23,588.62
+2026-07-22,PMax | All Products,Performance Max,20011,438,445.45,7.67,3692.69
+2026-07-22,Shopping | Desks,Shopping,16092,183,153.76,1.72,810.2
+2026-07-22,Display | Remarketing,Display,62688,230,104.24,0.93,437.49
+2026-07-23,Search | Brand,Search,2570,636,699.75,33.34,13676.44
+2026-07-23,Search | Standing Desks,Search,9896,569,988.78,14.11,6521.48
+2026-07-23,Search | Office Chairs,Search,8774,448,606.38,9.26,2686.42
+2026-07-23,Search | Competitors,Search,3933,136,367.57,1.39,684.95
+2026-07-23,PMax | All Products,Performance Max,20704,492,471.03,6.89,3432.87
+2026-07-23,Shopping | Desks,Shopping,11156,114,89.59,1.04,480.64
+2026-07-23,Display | Remarketing,Display,48418,194,85.11,0.63,218.64
+2026-07-24,Search | Brand,Search,2650,605,682.78,39.13,14401.61
+2026-07-24,Search | Standing Desks,Search,11226,657,1103.81,16.14,8286.6
+2026-07-24,Search | Office Chairs,Search,8012,443,587.4,10.65,3747.41
+2026-07-24,Search | Competitors,Search,4055,139,348.5,0.99,443.22
+2026-07-24,PMax | All Products,Performance Max,22835,491,443.76,5.87,3171.0
+2026-07-24,Shopping | Desks,Shopping,15536,185,140.79,1.38,613.2
+2026-07-24,Display | Remarketing,Display,43264,113,50.69,0.57,249.44
+2026-07-25,Search | Brand,Search,2306,525,554.65,34.84,15485.19
+2026-07-25,Search | Standing Desks,Search,7409,428,674.77,11.3,5779.44
+2026-07-25,Search | Office Chairs,Search,5287,300,451.47,7.93,2080.59
+2026-07-25,Search | Competitors,Search,3064,122,320.03,0.79,364.98
+2026-07-25,PMax | All Products,Performance Max,14065,332,322.14,4.08,1647.53
+2026-07-25,Shopping | Desks,Shopping,12851,153,131.27,1.87,1032.69
+2026-07-25,Display | Remarketing,Display,39802,130,61.28,0.58,258.5
+2026-07-26,Search | Brand,Search,2528,664,699.2,40.01,15826.0
+2026-07-26,Search | Standing Desks,Search,9626,580,921.75,10.49,5622.68
+2026-07-26,Search | Office Chairs,Search,5865,316,490.83,7.7,2271.22
+2026-07-26,Search | Competitors,Search,2378,100,286.46,0.68,299.15
+2026-07-26,PMax | All Products,Performance Max,14781,307,244.04,4.8,2225.61
+2026-07-26,Shopping | Desks,Shopping,11379,98,64.55,1.1,498.56
+2026-07-26,Display | Remarketing,Display,46318,157,80.34,0.61,266.02
+2026-07-27,Search | Brand,Search,2259,577,633.71,26.13,11228.56
+2026-07-27,Search | Standing Desks,Search,11428,733,1428.35,13.59,6041.55
+2026-07-27,Search | Office Chairs,Search,8305,444,724.64,8.97,2401.81
+2026-07-27,Search | Competitors,Search,3388,141,447.51,1.35,589.7
+2026-07-27,PMax | All Products,Performance Max,24338,467,405.29,6.97,3628.94
+2026-07-27,Shopping | Desks,Shopping,15922,210,165.04,2.35,1313.51
+2026-07-27,Display | Remarketing,Display,43855,165,68.62,0.84,399.6
+2026-07-28,Search | Brand,Search,3033,692,680.3,41.34,18007.41
+2026-07-28,Search | Standing Desks,Search,10893,711,1286.44,17.95,7457.22
+2026-07-28,Search | Office Chairs,Search,7571,432,546.99,8.04,2702.82
+2026-07-28,Search | Competitors,Search,3020,116,326.7,1.01,502.82
+2026-07-28,PMax | All Products,Performance Max,18437,422,387.34,5.32,2452.16
+2026-07-28,Shopping | Desks,Shopping,15547,217,168.58,3.89,1696.0
+2026-07-28,Display | Remarketing,Display,62904,242,116.76,1.15,484.36
+2026-07-29,Search | Brand,Search,2637,619,689.6,31.52,14376.06
+2026-07-29,Search | Standing Desks,Search,11397,707,1225.6,15.72,6607.4
+2026-07-29,Search | Office Chairs,Search,7713,407,503.51,10.46,2838.35
+2026-07-29,Search | Competitors,Search,3370,118,325.13,1.61,880.61
+2026-07-29,PMax | All Products,Performance Max,21077,392,369.67,5.11,2544.53
+2026-07-29,Shopping | Desks,Shopping,14893,232,190.3,3.31,1570.11
+2026-07-29,Display | Remarketing,Display,48875,185,76.08,0.58,211.2
+2026-07-30,Search | Brand,Search,2193,517,485.47,29.97,12384.14
+2026-07-30,Search | Standing Desks,Search,13141,726,1386.08,20.89,10459.72
+2026-07-30,Search | Office Chairs,Search,7811,453,555.51,10.09,2978.87
+2026-07-30,Search | Competitors,Search,3002,127,334.52,0.94,456.29
+2026-07-30,PMax | All Products,Performance Max,19075,417,379.2,7.41,3293.3
+2026-07-30,Shopping | Desks,Shopping,14741,175,161.01,2.15,1103.97
+2026-07-30,Display | Remarketing,Display,57911,226,103.21,0.79,378.32
+2026-07-31,Search | Brand,Search,2614,527,630.43,30.66,10401.9
+2026-07-31,Search | Standing Desks,Search,11020,727,1239.64,27.14,12205.28
+2026-07-31,Search | Office Chairs,Search,8225,419,575.11,8.63,2868.4
+2026-07-31,Search | Competitors,Search,3146,124,344.2,0.84,367.21
+2026-07-31,PMax | All Products,Performance Max,20450,421,423.26,5.74,2373.31
+2026-07-31,Shopping | Desks,Shopping,15398,181,138.51,1.76,912.26
+2026-07-31,Display | Remarketing,Display,59271,173,79.73,0.69,250.59
+2026-08-01,Search | Brand,Search,1822,432,486.84,32.11,13281.4
+2026-08-01,Search | Standing Desks,Search,8539,492,772.44,15.16,6800.28
+2026-08-01,Search | Office Chairs,Search,5560,280,384.37,7.81,2035.56
+2026-08-01,Search | Competitors,Search,2511,124,327.56,1.43,707.13
+2026-08-01,PMax | All Products,Performance Max,17535,366,349.62,4.54,2058.9
+2026-08-01,Shopping | Desks,Shopping,16778,189,157.44,2.29,1260.35
+2026-08-01,Display | Remarketing,Display,48840,181,87.83,0.58,224.18
+2026-08-02,Search | Brand,Search,2161,494,568.63,22.66,9568.21
+2026-08-02,Search | Standing Desks,Search,7891,527,940.98,17.23,8998.74
+2026-08-02,Search | Office Chairs,Search,5615,286,341.35,6.88,2021.03
+2026-08-02,Search | Competitors,Search,3372,114,334.57,0.91,437.39
+2026-08-02,PMax | All Products,Performance Max,17157,362,307.5,5.19,2334.43
+2026-08-02,Shopping | Desks,Shopping,11525,132,95.07,1.32,637.95
+2026-08-02,Display | Remarketing,Display,49221,156,71.43,0.61,279.57
+2026-08-03,Search | Brand,Search,2557,564,638.47,31.12,16573.6
+2026-08-03,Search | Standing Desks,Search,8342,477,891.23,8.16,4136.0
+2026-08-03,Search | Office Chairs,Search,9487,534,712.67,10.1,2332.84
+2026-08-03,Search | Competitors,Search,3510,164,425.07,1.34,669.17
+2026-08-03,PMax | All Products,Performance Max,18754,432,469.53,7.41,3217.55
+2026-08-03,Shopping | Desks,Shopping,13583,159,122.68,2.25,1000.75
+2026-08-03,Display | Remarketing,Display,53305,181,90.32,0.79,291.01
+2026-08-04,Search | Brand,Search,2959,637,676.99,44.88,17444.78
+2026-08-04,Search | Standing Desks,Search,9554,586,1132.88,20.73,12873.22
+2026-08-04,Search | Office Chairs,Search,6681,334,418.89,6.83,1753.79
+2026-08-04,Search | Competitors,Search,3601,148,401.62,1.05,585.3
+2026-08-04,PMax | All Products,Performance Max,25224,550,483.05,10.02,4671.74
+2026-08-04,Shopping | Desks,Shopping,15402,125,108.86,1.83,795.94
+2026-08-04,Display | Remarketing,Display,56620,218,100.0,0.83,289.66
+2026-08-05,Search | Brand,Search,2629,582,620.65,34.67,15220.14
+2026-08-05,Search | Standing Desks,Search,9936,570,1090.31,14.82,7365.08
+2026-08-05,Search | Office Chairs,Search,8497,401,541.08,8.68,2403.52
+2026-08-05,Search | Competitors,Search,3530,160,372.74,1.65,876.28
+2026-08-05,PMax | All Products,Performance Max,23860,467,494.8,5.58,2345.68
+2026-08-05,Shopping | Desks,Shopping,16679,200,166.61,2.44,1272.03
+2026-08-05,Display | Remarketing,Display,53013,213,95.92,1.0,361.59
+2026-08-06,Search | Brand,Search,2339,458,490.42,30.95,12191.25
+2026-08-06,Search | Standing Desks,Search,10610,644,1135.07,16.24,8923.2
+2026-08-06,Search | Office Chairs,Search,7948,398,593.14,10.05,3000.22
+2026-08-06,Search | Competitors,Search,3326,110,301.94,1.16,515.41
+2026-08-06,PMax | All Products,Performance Max,20539,347,346.93,6.73,3337.22
+2026-08-06,Shopping | Desks,Shopping,12563,156,125.69,1.3,680.92
+2026-08-06,Display | Remarketing,Display,48200,163,67.74,0.44,179.94
+2026-08-07,Search | Brand,Search,2557,559,570.3,30.35,14188.42
+2026-08-07,Search | Standing Desks,Search,11110,643,1151.06,18.08,8277.7
+2026-08-07,Search | Office Chairs,Search,8072,476,519.15,8.95,2875.75
+2026-08-07,Search | Competitors,Search,3147,103,243.1,1.14,532.86
+2026-08-07,PMax | All Products,Performance Max,19193,361,360.99,3.71,1532.2
+2026-08-07,Shopping | Desks,Shopping,13786,170,135.68,1.66,791.16
+2026-08-07,Display | Remarketing,Display,49809,151,58.33,0.56,196.4
+2026-08-08,Search | Brand,Search,1956,422,466.04,26.46,9304.46
+2026-08-08,Search | Standing Desks,Search,7463,479,814.6,11.83,5522.53
+2026-08-08,Search | Office Chairs,Search,6048,318,407.79,7.29,2165.1
+2026-08-08,Search | Competitors,Search,2526,104,274.84,0.95,529.06
+2026-08-08,PMax | All Products,Performance Max,14728,333,353.22,5.09,2226.37
+2026-08-08,Shopping | Desks,Shopping,11167,140,109.75,1.74,821.86
+2026-08-08,Display | Remarketing,Display,38883,111,50.26,0.48,207.82
+2026-08-09,Search | Brand,Search,2121,492,550.83,22.92,10770.14
+2026-08-09,Search | Standing Desks,Search,7992,462,782.3,16.54,8744.84
+2026-08-09,Search | Office Chairs,Search,5931,366,471.78,8.53,2594.45
+2026-08-09,Search | Competitors,Search,2561,98,241.02,0.68,338.18
+2026-08-09,PMax | All Products,Performance Max,12676,265,243.2,4.18,1727.46
+2026-08-09,Shopping | Desks,Shopping,12125,143,106.71,1.81,1012.32
+2026-08-09,Display | Remarketing,Display,46429,199,83.53,0.9,397.3
+2026-08-10,Search | Brand,Search,2787,591,705.04,59.31,25839.97
+2026-08-10,Search | Standing Desks,Search,11130,670,1148.21,13.43,7897.37
+2026-08-10,Search | Office Chairs,Search,7878,470,678.82,9.81,2999.96
+2026-08-10,Search | Competitors,Search,3206,126,334.03,1.15,475.27
+2026-08-10,PMax | All Products,Performance Max,22147,474,463.32,7.11,2724.17
+2026-08-10,Shopping | Desks,Shopping,15650,172,133.17,1.84,983.34
+2026-08-10,Display | Remarketing,Display,56373,230,104.19,1.06,485.71
+2026-08-11,Search | Brand,Search,2503,499,579.37,28.47,11360.52
+2026-08-11,Search | Standing Desks,Search,12295,694,1319.48,19.73,10698.1
+2026-08-11,Search | Office Chairs,Search,7819,436,593.05,9.52,2982.54
+2026-08-11,Search | Competitors,Search,3513,154,414.99,1.44,843.9
+2026-08-11,PMax | All Products,Performance Max,20913,457,511.34,5.98,2656.1
+2026-08-11,Shopping | Desks,Shopping,13971,179,146.43,2.69,1358.93
+2026-08-11,Display | Remarketing,Display,52990,234,100.3,0.79,364.38
+2026-08-12,Search | Brand,Search,2642,627,650.01,31.0,13315.33
+2026-08-12,Search | Standing Desks,Search,11185,718,1260.9,17.0,7657.0
+2026-08-12,Search | Office Chairs,Search,8938,555,912.29,8.57,2308.4
+2026-08-12,Search | Competitors,Search,3057,124,307.47,1.19,562.2
+2026-08-12,PMax | All Products,Performance Max,23626,489,538.91,7.14,2548.47
+2026-08-12,Shopping | Desks,Shopping,13653,160,123.87,2.76,1487.04
+2026-08-12,Display | Remarketing,Display,60249,204,92.92,0.58,239.25
+2026-08-13,Search | Brand,Search,2769,651,707.29,39.7,17713.55
+2026-08-13,Search | Standing Desks,Search,11865,700,1368.67,21.71,12228.19
+2026-08-13,Search | Office Chairs,Search,9478,462,619.43,8.63,2157.21
+2026-08-13,Search | Competitors,Search,3333,144,392.93,1.44,842.15
+2026-08-13,PMax | All Products,Performance Max,23087,501,531.72,5.94,2301.0
+2026-08-13,Shopping | Desks,Shopping,15347,183,159.56,1.9,842.94
+2026-08-13,Display | Remarketing,Display,61921,206,87.99,0.82,386.98
+2026-08-14,Search | Brand,Search,2444,590,697.71,28.61,12421.83
+2026-08-14,Search | Standing Desks,Search,10749,712,1299.34,20.17,10804.21
+2026-08-14,Search | Office Chairs,Search,8248,437,607.4,7.54,2329.08
+2026-08-14,Search | Competitors,Search,3681,147,345.43,1.65,776.54
+2026-08-14,PMax | All Products,Performance Max,25534,544,542.66,11.48,5439.77
+2026-08-14,Shopping | Desks,Shopping,12773,144,111.81,2.13,1191.9
+2026-08-14,Display | Remarketing,Display,75402,251,109.14,0.86,274.01
+2026-08-15,Search | Brand,Search,2052,499,549.41,37.77,16283.57
+2026-08-15,Search | Standing Desks,Search,9001,560,1072.61,15.55,7478.52
+2026-08-15,Search | Office Chairs,Search,6287,424,625.08,10.93,3173.42
+2026-08-15,Search | Competitors,Search,1937,97,265.03,1.05,450.93
+2026-08-15,PMax | All Products,Performance Max,14498,309,295.29,7.12,3328.06
+2026-08-15,Shopping | Desks,Shopping,13679,180,124.71,2.09,1156.03
+2026-08-15,Display | Remarketing,Display,38501,136,64.5,0.61,272.63
+2026-08-16,Search | Brand,Search,2155,520,578.04,33.07,15674.77
+2026-08-16,Search | Standing Desks,Search,9856,755,1444.51,30.96,17769.94
+2026-08-16,Search | Office Chairs,Search,6859,335,418.71,6.74,1932.29
+2026-08-16,Search | Competitors,Search,3126,123,316.24,1.12,521.86
+2026-08-16,PMax | All Products,Performance Max,16926,398,396.64,4.99,1826.84
+2026-08-16,Shopping | Desks,Shopping,13086,172,140.61,1.76,799.3
+2026-08-16,Display | Remarketing,Display,41075,150,65.42,0.72,311.02
+2026-08-17,Search | Brand,Search,2557,567,608.41,22.2,8837.64
+2026-08-17,Search | Standing Desks,Search,9405,640,1279.66,21.24,9759.0
+2026-08-17,Search | Office Chairs,Search,7136,427,559.13,9.13,2965.57
+2026-08-17,Search | Competitors,Search,4268,181,439.31,1.96,832.01
+2026-08-17,PMax | All Products,Performance Max,22734,464,392.0,5.44,2404.76
+2026-08-17,Shopping | Desks,Shopping,17473,227,169.66,3.11,1721.53
+2026-08-17,Display | Remarketing,Display,75999,267,116.81,1.18,456.24
+2026-08-18,Search | Brand,Search,2650,650,628.49,27.62,10227.69
+2026-08-18,Search | Standing Desks,Search,8964,538,942.8,12.92,7299.67
+2026-08-18,Search | Office Chairs,Search,8347,492,679.61,11.48,3040.34
+2026-08-18,Search | Competitors,Search,3334,99,251.31,0.93,435.54
+2026-08-18,PMax | All Products,Performance Max,22218,475,496.94,6.65,3102.41
+2026-08-18,Shopping | Desks,Shopping,14272,180,168.1,2.11,864.23
+2026-08-18,Display | Remarketing,Display,52138,195,94.17,0.85,403.23
+2026-08-19,Search | Brand,Search,3113,850,915.11,45.77,22801.01
+2026-08-19,Search | Standing Desks,Search,10784,685,1268.22,23.06,12066.42
+2026-08-19,Search | Office Chairs,Search,6287,354,496.43,7.15,1731.85
+2026-08-19,Search | Competitors,Search,4171,169,492.21,1.38,727.52
+2026-08-19,PMax | All Products,Performance Max,24032,509,455.13,5.32,2432.57
+2026-08-19,Shopping | Desks,Shopping,16771,208,175.83,2.48,1204.67
+2026-08-19,Display | Remarketing,Display,53711,212,84.82,0.83,333.81
+2026-08-20,Search | Brand,Search,2173,534,622.96,41.48,20221.03
+2026-08-20,Search | Standing Desks,Search,10986,729,1367.79,20.51,8471.89
+2026-08-20,Search | Office Chairs,Search,8179,522,713.78,10.82,3259.75
+2026-08-20,Search | Competitors,Search,3018,106,267.02,1.14,531.16
+2026-08-20,PMax | All Products,Performance Max,23487,490,513.79,7.25,3318.29
+2026-08-20,Shopping | Desks,Shopping,14088,196,140.11,2.03,1171.73
+2026-08-20,Display | Remarketing,Display,57791,172,85.44,0.68,291.51
+2026-08-21,Search | Brand,Search,3220,696,681.23,48.43,19150.35
+2026-08-21,Search | Standing Desks,Search,10052,552,1089.92,12.49,7297.04
+2026-08-21,Search | Office Chairs,Search,7131,385,500.05,7.86,2609.66
+2026-08-21,Search | Competitors,Search,3974,150,377.98,1.34,630.14
+2026-08-21,PMax | All Products,Performance Max,25891,581,578.22,7.32,3338.44
+2026-08-21,Shopping | Desks,Shopping,15427,162,128.19,2.61,1264.46
+2026-08-21,Display | Remarketing,Display,57901,249,113.33,1.26,487.21
+2026-08-22,Search | Brand,Search,2178,478,519.22,31.1,11809.17
+2026-08-22,Search | Standing Desks,Search,7567,448,813.2,11.61,5382.19
+2026-08-22,Search | Office Chairs,Search,6569,403,535.0,9.04,3065.97
+2026-08-22,Search | Competitors,Search,2767,111,295.09,1.2,526.39
+2026-08-22,PMax | All Products,Performance Max,14756,337,350.33,3.35,1267.49
+2026-08-22,Shopping | Desks,Shopping,10759,133,100.17,1.86,848.77
+2026-08-22,Display | Remarketing,Display,48276,186,86.08,0.44,190.47
+2026-08-23,Search | Brand,Search,2157,488,495.62,28.54,12068.05
+2026-08-23,Search | Standing Desks,Search,8356,527,987.01,17.28,7191.44
+2026-08-23,Search | Office Chairs,Search,6187,319,425.57,9.33,2384.33
+2026-08-23,Search | Competitors,Search,2265,77,194.6,0.66,396.64
+2026-08-23,PMax | All Products,Performance Max,20871,439,368.29,7.38,3563.75
+2026-08-23,Shopping | Desks,Shopping,13825,140,104.05,1.8,882.57
+2026-08-23,Display | Remarketing,Display,36009,109,51.29,0.46,208.25
+2026-08-24,Search | Brand,Search,3116,758,887.34,41.25,16163.35
+2026-08-24,Search | Standing Desks,Search,8503,614,1215.51,17.71,8554.86
+2026-08-24,Search | Office Chairs,Search,7622,424,554.11,9.68,2537.3
+2026-08-24,Search | Competitors,Search,4009,172,477.08,1.57,738.7
+2026-08-24,PMax | All Products,Performance Max,22520,473,471.11,7.32,3067.58
+2026-08-24,Shopping | Desks,Shopping,16770,205,174.35,2.06,964.46
+2026-08-24,Display | Remarketing,Display,56880,248,101.35,0.88,356.37
+2026-08-25,Search | Brand,Search,2672,607,602.73,41.91,18978.58
+2026-08-25,Search | Standing Desks,Search,11723,597,1027.54,15.55,7608.27
+2026-08-25,Search | Office Chairs,Search,9710,617,781.26,15.46,4940.33
+2026-08-25,Search | Competitors,Search,2974,121,332.02,1.35,639.3
+2026-08-25,PMax | All Products,Performance Max,22251,473,428.92,5.49,2230.41
+2026-08-25,Shopping | Desks,Shopping,14551,200,176.86,3.07,1604.28
+2026-08-25,Display | Remarketing,Display,50939,198,87.01,0.67,242.96
+2026-08-26,Search | Brand,Search,3036,675,679.94,44.4,21729.49
+2026-08-26,Search | Standing Desks,Search,10692,712,1221.84,13.16,6590.85
+2026-08-26,Search | Office Chairs,Search,5955,299,415.01,6.63,2102.46
+2026-08-26,Search | Competitors,Search,3673,183,512.11,1.69,763.37
+2026-08-26,PMax | All Products,Performance Max,21845,438,397.23,5.44,2072.53
+2026-08-26,Shopping | Desks,Shopping,17654,228,175.38,2.12,1197.45
+2026-08-26,Display | Remarketing,Display,52782,160,72.1,0.52,230.61
+2026-08-27,Search | Brand,Search,2659,761,858.3,64.8,31861.46
+2026-08-27,Search | Standing Desks,Search,13234,731,1373.75,15.11,7012.64
+2026-08-27,Search | Office Chairs,Search,7197,434,533.05,8.62,2320.07
+2026-08-27,Search | Competitors,Search,3730,160,477.2,1.34,584.25
+2026-08-27,PMax | All Products,Performance Max,27726,612,576.05,8.93,4506.19
+2026-08-27,Shopping | Desks,Shopping,16536,218,170.44,1.66,684.31
+2026-08-27,Display | Remarketing,Display,49889,181,93.37,0.58,242.93
+2026-08-28,Search | Brand,Search,2927,668,811.02,35.45,18242.66
+2026-08-28,Search | Standing Desks,Search,10597,740,1314.16,19.66,10046.14
+2026-08-28,Search | Office Chairs,Search,7114,420,563.45,11.65,3313.05
+2026-08-28,Search | Competitors,Search,3471,133,364.43,1.59,764.07
+2026-08-28,PMax | All Products,Performance Max,26914,568,637.88,7.29,2903.41
+2026-08-28,Shopping | Desks,Shopping,13613,214,186.84,2.91,1806.55
+2026-08-28,Display | Remarketing,Display,46880,159,77.06,0.61,275.87
+2026-08-29,Search | Brand,Search,2926,693,729.36,50.3,21941.25
+2026-08-29,Search | Standing Desks,Search,6501,388,680.51,9.78,4847.51
+2026-08-29,Search | Office Chairs,Search,6668,339,419.91,7.59,2454.97
+2026-08-29,Search | Competitors,Search,2786,110,295.51,1.24,575.9
+2026-08-29,PMax | All Products,Performance Max,16002,328,322.37,5.05,2373.38
+2026-08-29,Shopping | Desks,Shopping,14584,183,145.63,2.02,919.36
+2026-08-29,Display | Remarketing,Display,41814,143,69.88,0.59,317.29
+2026-08-30,Search | Brand,Search,2253,537,608.97,46.82,18070.45
+2026-08-30,Search | Standing Desks,Search,9224,595,1100.06,11.34,4949.36
+2026-08-30,Search | Office Chairs,Search,6932,382,497.18,7.37,2301.3
+2026-08-30,Search | Competitors,Search,2289,80,235.56,0.64,330.36
+2026-08-30,PMax | All Products,Performance Max,16228,390,353.86,7.84,3576.56
+2026-08-30,Shopping | Desks,Shopping,10898,141,112.24,1.71,940.81
+2026-08-30,Display | Remarketing,Display,44854,146,71.53,0.78,354.16
+2026-08-31,Search | Brand,Search,2933,759,788.1,36.37,15793.5
+2026-08-31,Search | Standing Desks,Search,10922,714,1373.38,18.42,9502.25
+2026-08-31,Search | Office Chairs,Search,7193,443,600.22,8.32,2289.05
+2026-08-31,Search | Competitors,Search,2952,113,377.23,0.98,472.51
+2026-08-31,PMax | All Products,Performance Max,21823,430,416.31,5.11,2291.21
+2026-08-31,Shopping | Desks,Shopping,15552,192,150.79,1.77,841.82
+2026-08-31,Display | Remarketing,Display,56330,208,89.47,0.88,338.6
+2026-09-01,Search | Brand,Search,2634,570,657.96,40.77,17190.85
+2026-09-01,Search | Standing Desks,Search,11741,657,1269.99,18.29,8202.6
+2026-09-01,Search | Office Chairs,Search,6565,369,452.66,6.49,1750.79
+2026-09-01,Search | Competitors,Search,3241,123,334.11,0.9,418.13
+2026-09-01,PMax | All Products,Performance Max,26025,501,462.22,6.33,3057.75
+2026-09-01,Shopping | Desks,Shopping,15255,186,153.88,2.36,1332.96
+2026-09-01,Display | Remarketing,Display,53142,162,67.85,0.78,343.24
+2026-09-02,Search | Brand,Search,2426,650,790.11,39.6,14085.95
+2026-09-02,Search | Standing Desks,Search,8584,485,893.32,14.09,6031.48
+2026-09-02,Search | Office Chairs,Search,7456,428,558.52,9.92,3210.45
+2026-09-02,Search | Competitors,Search,3703,159,404.43,1.5,723.44
+2026-09-02,PMax | All Products,Performance Max,24327,534,549.8,7.42,2772.34
+2026-09-02,Shopping | Desks,Shopping,17795,202,181.31,2.07,1020.67
+2026-09-02,Display | Remarketing,Display,57570,197,85.66,0.85,271.18
+2026-09-03,Search | Brand,Search,2832,651,699.93,37.83,15300.46
+2026-09-03,Search | Standing Desks,Search,8521,481,843.37,11.64,6859.35
+2026-09-03,Search | Office Chairs,Search,8641,459,665.0,7.55,2437.56
+2026-09-03,Search | Competitors,Search,3231,111,289.5,1.1,487.72
+2026-09-03,PMax | All Products,Performance Max,24759,552,529.99,8.53,4507.75
+2026-09-03,Shopping | Desks,Shopping,17762,249,185.62,2.76,1338.12
+2026-09-03,Display | Remarketing,Display,61509,199,95.13,0.77,302.44
+2026-09-04,Search | Brand,Search,6203,1545,1719.31,143.98,66233.34
+2026-09-04,Search | Standing Desks,Search,21112,1396,2535.8,49.17,24254.89
+2026-09-04,Search | Office Chairs,Search,11956,621,823.99,19.22,5003.72
+2026-09-04,Search | Competitors,Search,5309,191,544.72,1.78,817.38
+2026-09-04,PMax | All Products,Performance Max,45094,1000,954.33,20.39,9522.35
+2026-09-04,Shopping | Desks,Shopping,27409,367,320.67,5.41,2491.65
+2026-09-04,Display | Remarketing,Display,58130,220,92.77,1.3,480.31
+2026-09-05,Search | Brand,Search,4243,1005,1085.93,61.74,22369.77
+2026-09-05,Search | Standing Desks,Search,14859,863,1565.65,25.46,12257.05
+2026-09-05,Search | Office Chairs,Search,12031,671,901.2,20.54,5942.66
+2026-09-05,Search | Competitors,Search,4747,175,418.71,1.84,778.83
+2026-09-05,PMax | All Products,Performance Max,36630,826,688.99,14.28,6390.34
+2026-09-05,Shopping | Desks,Shopping,26035,300,269.78,5.31,2697.2
+2026-09-05,Display | Remarketing,Display,34201,91,37.9,0.5,212.43
+2026-09-06,Search | Brand,Search,4742,1198,1307.2,117.53,44761.53
+2026-09-06,Search | Standing Desks,Search,22371,1478,3118.26,59.83,25224.21
+2026-09-06,Search | Office Chairs,Search,13875,726,987.0,19.56,6876.53
+2026-09-06,Search | Competitors,Search,6404,273,796.43,3.13,1410.4
+2026-09-06,PMax | All Products,Performance Max,38459,748,746.51,20.05,9266.28
+2026-09-06,Shopping | Desks,Shopping,28140,312,245.65,5.81,2993.42
+2026-09-06,Display | Remarketing,Display,37619,125,64.99,0.86,298.82
+2026-09-07,Search | Brand,Search,6446,1663,1975.1,148.73,54801.77
+2026-09-07,Search | Standing Desks,Search,22046,1152,2133.95,36.96,19996.82
+2026-09-07,Search | Office Chairs,Search,16920,1047,1487.86,31.14,9111.79
+2026-09-07,Search | Competitors,Search,6299,245,672.78,3.86,1806.63
+2026-09-07,PMax | All Products,Performance Max,49521,1121,1113.42,17.1,7472.73
+2026-09-07,Shopping | Desks,Shopping,36943,420,312.48,7.46,3309.6
+2026-09-07,Display | Remarketing,Display,53078,211,95.03,1.28,499.88
+2026-09-08,Search | Brand,Search,2878,680,834.79,43.73,16089.63
+2026-09-08,Search | Standing Desks,Search,8975,558,1131.2,15.46,8021.97
+2026-09-08,Search | Office Chairs,Search,6758,398,507.53,8.63,2592.36
+2026-09-08,Search | Competitors,Search,3353,127,383.69,1.38,601.08
+2026-09-08,PMax | All Products,Performance Max,24771,458,386.17,7.58,3178.06
+2026-09-08,Shopping | Desks,Shopping,15575,201,169.09,2.46,1106.51
+2026-09-08,Display | Remarketing,Display,56137,235,97.3,1.03,471.02
+2026-09-09,Search | Brand,Search,3129,789,865.17,42.43,14739.95
+2026-09-09,Search | Standing Desks,Search,11261,745,1441.91,28.04,13989.12
+2026-09-09,Search | Office Chairs,Search,7885,440,602.51,8.0,2196.5
+2026-09-09,Search | Competitors,Search,3399,170,447.06,2.4,1080.79
+2026-09-09,PMax | All Products,Performance Max,21634,401,451.2,4.37,2174.09
+2026-09-09,Shopping | Desks,Shopping,16132,229,193.57,2.73,1485.08
+2026-09-09,Display | Remarketing,Display,52335,164,74.49,0.47,215.17
+2026-09-10,Search | Brand,Search,3313,745,838.55,39.93,15352.6
+2026-09-10,Search | Standing Desks,Search,12283,815,1413.11,26.43,13934.7
+2026-09-10,Search | Office Chairs,Search,8679,527,702.96,8.77,2477.14
+2026-09-10,Search | Competitors,Search,4020,202,612.81,1.79,788.56
+2026-09-10,PMax | All Products,Performance Max,22449,445,465.21,6.29,3120.35
+2026-09-10,Shopping | Desks,Shopping,16520,216,177.06,2.49,1538.0
+2026-09-10,Display | Remarketing,Display,51523,199,86.9,0.84,346.89
+2026-09-11,Search | Brand,Search,2378,584,648.58,38.26,16938.25
+2026-09-11,Search | Standing Desks,Search,11604,634,1090.0,18.4,8503.34
+2026-09-11,Search | Office Chairs,Search,8041,433,566.49,7.53,2242.96
+2026-09-11,Search | Competitors,Search,2964,128,363.42,1.13,437.5
+2026-09-11,PMax | All Products,Performance Max,19822,502,471.4,5.81,2209.87
+2026-09-11,Shopping | Desks,Shopping,15943,167,138.58,1.92,961.87
+2026-09-11,Display | Remarketing,Display,61795,223,100.92,0.77,296.73
+2026-09-12,Search | Brand,Search,2463,593,654.41,40.33,18598.96
+2026-09-12,Search | Standing Desks,Search,9445,614,1187.31,16.8,8523.97
+2026-09-12,Search | Office Chairs,Search,5695,341,462.64,6.61,1825.6
+2026-09-12,Search | Competitors,Search,3223,128,327.75,0.85,425.56
+2026-09-12,PMax | All Products,Performance Max,25388,534,482.13,9.45,3950.5
+2026-09-12,Shopping | Desks,Shopping,11613,163,119.29,2.1,895.76
+2026-09-12,Display | Remarketing,Display,42596,160,71.67,0.79,363.94
+2026-09-13,Search | Brand,Search,2373,653,653.81,42.26,18745.42
+2026-09-13,Search | Standing Desks,Search,9663,550,1012.44,10.18,5231.71
+2026-09-13,Search | Office Chairs,Search,4987,256,317.41,5.07,1476.58
+2026-09-13,Search | Competitors,Search,3321,130,341.91,1.33,539.26
+2026-09-13,PMax | All Products,Performance Max,17798,335,302.0,4.51,1998.58
+2026-09-13,Shopping | Desks,Shopping,14115,140,111.23,1.81,948.13
+2026-09-13,Display | Remarketing,Display,43372,156,68.15,0.55,229.55
+2026-09-14,Search | Brand,Search,2951,814,976.05,48.28,19854.78
+2026-09-14,Search | Standing Desks,Search,10463,640,1203.66,13.59,6106.71
+2026-09-14,Search | Office Chairs,Search,10342,548,754.54,12.77,3652.53
+2026-09-14,Search | Competitors,Search,3313,114,314.24,1.43,677.9
+2026-09-14,PMax | All Products,Performance Max,17625,391,350.95,6.09,2431.42
+2026-09-14,Shopping | Desks,Shopping,13689,178,131.39,2.14,1047.75
+2026-09-14,Display | Remarketing,Display,60556,180,75.04,0.78,386.92
+2026-09-15,Search | Brand,Search,3002,728,773.79,35.12,12979.86
+2026-09-15,Search | Standing Desks,Search,11437,611,1154.05,14.55,8290.04
+2026-09-15,Search | Office Chairs,Search,8324,502,632.72,9.79,2765.65
+2026-09-15,Search | Competitors,Search,3160,118,295.89,1.19,476.68
+2026-09-15,PMax | All Products,Performance Max,19818,533,529.64,8.41,3105.64
+2026-09-15,Shopping | Desks,Shopping,15684,175,130.1,1.74,764.05
+2026-09-15,Display | Remarketing,Display,68022,308,118.51,1.18,480.17
+2026-09-16,Search | Brand,Search,2677,623,670.3,30.66,13763.8
+2026-09-16,Search | Standing Desks,Search,10929,696,1164.61,15.8,7037.03
+2026-09-16,Search | Office Chairs,Search,8778,448,613.7,11.68,3550.1
+2026-09-16,Search | Competitors,Search,3480,156,442.45,1.75,818.35
+2026-09-16,PMax | All Products,Performance Max,27359,467,421.64,10.04,4288.72
+2026-09-16,Shopping | Desks,Shopping,15376,181,159.04,2.38,1159.8
+2026-09-16,Display | Remarketing,Display,56267,212,91.36,0.7,251.44
+2026-09-17,Search | Brand,Search,2976,731,820.94,46.4,18999.55
+2026-09-17,Search | Standing Desks,Search,11948,768,1385.68,15.61,7128.65
+2026-09-17,Search | Office Chairs,Search,7451,362,458.6,8.0,2092.07
+2026-09-17,Search | Competitors,Search,3332,128,370.96,1.1,484.48
+2026-09-17,PMax | All Products,Performance Max,20146,426,473.36,7.71,3214.9
+2026-09-17,Shopping | Desks,Shopping,15563,208,170.67,2.61,1425.75
+2026-09-17,Display | Remarketing,Display,71301,266,128.09,1.0,420.22
+2026-09-18,Search | Brand,Search,2971,732,756.7,36.92,14539.52
+2026-09-18,Search | Standing Desks,Search,11808,698,1250.24,20.17,10596.19
+2026-09-18,Search | Office Chairs,Search,7369,414,562.52,8.46,2445.72
+2026-09-18,Search | Competitors,Search,2910,117,303.62,1.02,482.33
+2026-09-18,PMax | All Products,Performance Max,26088,513,507.26,7.68,3601.07
+2026-09-18,Shopping | Desks,Shopping,17637,196,168.92,2.09,1000.98
+2026-09-18,Display | Remarketing,Display,59338,230,102.82,0.62,254.74
+2026-09-19,Search | Brand,Search,2224,515,534.73,19.31,7729.4
+2026-09-19,Search | Standing Desks,Search,8149,481,894.71,11.7,6417.38
+2026-09-19,Search | Office Chairs,Search,6264,315,448.32,9.97,2909.17
+2026-09-19,Search | Competitors,Search,2466,82,230.1,0.86,422.22
+2026-09-19,PMax | All Products,Performance Max,17836,414,447.69,5.44,2527.89
+2026-09-19,Shopping | Desks,Shopping,9459,130,99.42,1.72,809.06
+2026-09-19,Display | Remarketing,Display,42152,152,64.98,0.54,244.04
+2026-09-20,Search | Brand,Search,2013,507,598.56,28.8,11840.07
+2026-09-20,Search | Standing Desks,Search,7610,498,916.71,10.71,4988.17
+2026-09-20,Search | Office Chairs,Search,7422,411,549.2,16.07,4795.09
+2026-09-20,Search | Competitors,Search,2586,124,384.96,1.09,430.77
+2026-09-20,PMax | All Products,Performance Max,17486,409,370.35,5.18,2309.32
+2026-09-20,Shopping | Desks,Shopping,14867,183,133.4,2.42,1078.83
+2026-09-20,Display | Remarketing,Display,44194,168,81.43,0.75,317.33
+2026-09-21,Search | Brand,Search,2664,598,673.48,24.59,9547.43
+2026-09-21,Search | Standing Desks,Search,12694,785,1449.31,21.87,11266.92
+2026-09-21,Search | Office Chairs,Search,7722,402,505.89,10.62,2830.78
+2026-09-21,Search | Competitors,Search,3595,109,278.09,0.69,342.31
+2026-09-21,PMax | All Products,Performance Max,30360,706,713.7,12.1,5027.29
+2026-09-21,Shopping | Desks,Shopping,16321,204,161.83,3.14,1807.29
+2026-09-21,Display | Remarketing,Display,61728,241,112.65,1.74,648.65
+2026-09-22,Search | Brand,Search,2686,636,667.62,44.91,21187.39
+2026-09-22,Search | Standing Desks,Search,11970,678,1308.06,18.29,9260.59
+2026-09-22,Search | Office Chairs,Search,8005,465,580.37,8.38,2188.28
+2026-09-22,Search | Competitors,Search,3179,149,416.65,1.2,653.03
+2026-09-22,PMax | All Products,Performance Max,22826,409,344.06,7.0,3501.02
+2026-09-22,Shopping | Desks,Shopping,15569,219,164.49,3.07,1464.07
+2026-09-22,Display | Remarketing,Display,55116,188,83.52,0.6,226.14
+2026-09-23,Search | Brand,Search,3063,820,951.7,47.12,19055.74
+2026-09-23,Search | Standing Desks,Search,9817,695,1447.45,15.89,7348.42
+2026-09-23,Search | Office Chairs,Search,7966,476,604.82,12.59,3678.5
+2026-09-23,Search | Competitors,Search,3677,142,413.98,1.12,496.01
+2026-09-23,PMax | All Products,Performance Max,23631,490,476.59,4.47,1985.85
+2026-09-23,Shopping | Desks,Shopping,16371,198,157.82,2.65,1280.19
+2026-09-23,Display | Remarketing,Display,52162,247,100.1,1.01,386.4
+2026-09-24,Search | Brand,Search,2774,721,729.62,56.96,26496.25
+2026-09-24,Search | Standing Desks,Search,11820,671,1243.88,16.68,6733.88
+2026-09-24,Search | Office Chairs,Search,9270,512,708.76,9.15,2117.77
+2026-09-24,Search | Competitors,Search,3663,168,456.43,1.16,491.98
+2026-09-24,PMax | All Products,Performance Max,21597,497,541.38,7.41,3296.17
+2026-09-24,Shopping | Desks,Shopping,15610,201,159.26,2.75,1200.56
+2026-09-24,Display | Remarketing,Display,54522,163,62.87,0.5,207.24
+2026-09-25,Search | Brand,Search,2768,612,695.95,32.42,14636.27
+2026-09-25,Search | Standing Desks,Search,10550,633,1280.91,13.56,6120.29
+2026-09-25,Search | Office Chairs,Search,7057,380,477.85,6.35,1832.59
+2026-09-25,Search | Competitors,Search,3303,120,354.12,0.98,472.01
+2026-09-25,PMax | All Products,Performance Max,23507,425,425.41,5.2,2199.44
+2026-09-25,Shopping | Desks,Shopping,14725,192,168.92,2.84,1563.6
+2026-09-25,Display | Remarketing,Display,49407,159,72.41,0.5,206.07
+2026-09-26,Search | Brand,Search,1912,437,493.59,36.96,16896.78
+2026-09-26,Search | Standing Desks,Search,8198,558,1056.66,9.84,4852.73
+2026-09-26,Search | Office Chairs,Search,5606,291,393.38,7.86,2280.94
+2026-09-26,Search | Competitors,Search,2487,100,281.38,1.4,618.33
+2026-09-26,PMax | All Products,Performance Max,17898,343,324.63,5.84,2360.95
+2026-09-26,Shopping | Desks,Shopping,14364,198,187.73,2.05,1077.12
+2026-09-26,Display | Remarketing,Display,41826,185,86.29,0.78,311.11
+2026-09-27,Search | Brand,Search,2509,601,681.35,37.58,15877.15
+2026-09-27,Search | Standing Desks,Search,7997,531,960.57,18.95,8569.92
+2026-09-27,Search | Office Chairs,Search,5809,294,383.83,4.19,1244.67
+2026-09-27,Search | Competitors,Search,2572,107,305.47,0.85,468.89
+2026-09-27,PMax | All Products,Performance Max,20248,406,378.68,5.51,2690.75
+2026-09-27,Shopping | Desks,Shopping,11680,129,102.05,1.47,630.05
+2026-09-27,Display | Remarketing,Display,40370,148,71.63,0.48,196.89
+2026-09-28,Search | Brand,Search,3008,672,754.37,55.69,20134.01
+2026-09-28,Search | Standing Desks,Search,11076,696,1191.63,20.49,11274.27
+2026-09-28,Search | Office Chairs,Search,8416,401,529.96,10.53,3095.72
+2026-09-28,Search | Competitors,Search,3178,132,365.45,1.64,906.68
+2026-09-28,PMax | All Products,Performance Max,24805,537,533.68,6.59,2925.4
+2026-09-28,Shopping | Desks,Shopping,15962,202,163.64,2.72,1450.46
+2026-09-28,Display | Remarketing,Display,58108,231,111.83,0.99,380.09
+2026-09-29,Search | Brand,Search,2198,519,603.83,31.98,15278.04
+2026-09-29,Search | Standing Desks,Search,10714,751,1232.9,17.98,9688.25
+2026-09-29,Search | Office Chairs,Search,9818,545,754.71,13.12,4150.11
+2026-09-29,Search | Competitors,Search,3363,141,401.01,1.28,598.36
+2026-09-29,PMax | All Products,Performance Max,25434,519,539.91,5.92,2437.94
+2026-09-29,Shopping | Desks,Shopping,16618,242,186.28,3.91,1505.25
+2026-09-29,Display | Remarketing,Display,52226,207,92.88,0.84,383.95
+2026-09-30,Search | Brand,Search,3677,927,971.06,46.18,16265.65
+2026-09-30,Search | Standing Desks,Search,9212,520,884.53,7.68,3424.76
+2026-09-30,Search | Office Chairs,Search,7717,442,594.94,7.99,2303.52
+2026-09-30,Search | Competitors,Search,3207,122,353.08,1.19,534.79
+2026-09-30,PMax | All Products,Performance Max,24239,533,484.81,6.29,2299.55
+2026-09-30,Shopping | Desks,Shopping,15754,184,156.61,2.79,1540.68
+2026-09-30,Display | Remarketing,Display,73668,234,102.06,1.03,439.2
+2026-10-01,Search | Brand,Search,3052,827,851.79,40.74,20108.07
+2026-10-01,Search | Standing Desks,Search,11265,677,1191.81,13.97,5951.67
+2026-10-01,Search | Office Chairs,Search,11582,609,837.56,11.19,3206.06
+2026-10-01,Search | Competitors,Search,3676,154,416.03,1.6,716.05
+2026-10-01,PMax | All Products,Performance Max,19188,421,411.95,5.54,2197.56
+2026-10-01,Shopping | Desks,Shopping,17595,244,183.5,2.64,1585.78
+2026-10-01,Display | Remarketing,Display,65546,225,83.55,0.76,317.58
+2026-10-02,Search | Brand,Search,2832,703,718.12,44.72,18178.83
+2026-10-02,Search | Standing Desks,Search,10937,639,1150.45,16.6,7599.56
+2026-10-02,Search | Office Chairs,Search,13226,824,1103.72,16.98,4885.76
+2026-10-02,Search | Competitors,Search,3446,132,331.13,0.87,445.91
+2026-10-02,PMax | All Products,Performance Max,24609,522,475.21,7.53,3526.7
+2026-10-02,Shopping | Desks,Shopping,14647,174,142.17,2.79,1605.23
+2026-10-02,Display | Remarketing,Display,61805,212,106.71,0.88,283.55
+2026-10-03,Search | Brand,Search,2216,547,566.94,25.94,10817.24
+2026-10-03,Search | Standing Desks,Search,8737,545,1030.6,14.34,6075.01
+2026-10-03,Search | Office Chairs,Search,7915,415,496.5,4.98,1554.04
+2026-10-03,Search | Competitors,Search,2721,117,335.18,0.97,436.88
+2026-10-03,PMax | All Products,Performance Max,18708,432,397.34,4.76,2494.22
+2026-10-03,Shopping | Desks,Shopping,11977,142,113.28,1.76,709.09
+2026-10-03,Display | Remarketing,Display,57879,185,80.55,0.66,321.09
+2026-10-04,Search | Brand,Search,2155,552,596.85,41.73,14508.5
+2026-10-04,Search | Standing Desks,Search,7442,448,740.23,10.21,4131.74
+2026-10-04,Search | Office Chairs,Search,8216,500,629.24,7.96,2059.86
+2026-10-04,Search | Competitors,Search,2742,130,333.34,1.18,537.06
+2026-10-04,PMax | All Products,Performance Max,18230,468,483.96,5.03,2028.05
+2026-10-04,Shopping | Desks,Shopping,12102,143,119.86,1.88,878.88
+2026-10-04,Display | Remarketing,Display,46727,115,52.1,0.37,158.23
+2026-10-05,Search | Brand,Search,2523,556,653.06,37.02,16383.21
+2026-10-05,Search | Standing Desks,Search,9805,559,1014.19,15.74,7524.24
+2026-10-05,Search | Office Chairs,Search,12246,783,1099.26,12.63,3280.47
+2026-10-05,Search | Competitors,Search,3202,130,383.23,1.24,557.4
+2026-10-05,PMax | All Products,Performance Max,18673,405,445.87,7.09,3297.69
+2026-10-05,Shopping | Desks,Shopping,14748,149,123.45,1.91,873.65
+2026-10-05,Display | Remarketing,Display,68533,224,102.8,1.07,434.49
+2026-10-06,Search | Brand,Search,3282,766,911.48,57.0,24725.66
+2026-10-06,Search | Standing Desks,Search,13404,906,1892.07,25.94,12354.31
+2026-10-06,Search | Office Chairs,Search,11014,657,829.68,14.75,4060.1
+2026-10-06,Search | Competitors,Search,3432,137,407.56,1.31,614.14
+2026-10-06,PMax | All Products,Performance Max,26564,617,515.96,10.57,5587.61
+2026-10-06,Shopping | Desks,Shopping,16735,162,123.72,2.18,1140.46
+2026-10-06,Display | Remarketing,Display,56060,152,70.05,0.59,215.14
+2026-10-07,Search | Brand,Search,3350,649,721.34,43.08,20251.62
+2026-10-07,Search | Standing Desks,Search,10297,640,1352.48,12.84,6628.1
+2026-10-07,Search | Office Chairs,Search,12521,708,856.9,14.69,4026.53
+2026-10-07,Search | Competitors,Search,3271,130,329.74,1.12,510.87
+2026-10-07,PMax | All Products,Performance Max,22108,464,392.68,7.01,2778.3
+2026-10-07,Shopping | Desks,Shopping,17209,215,193.39,2.75,1344.92
+2026-10-07,Display | Remarketing,Display,53208,154,65.63,0.75,302.63
+2026-10-08,Search | Brand,Search,2629,601,653.27,41.83,14548.42
+2026-10-08,Search | Standing Desks,Search,12911,859,1706.04,17.14,9111.36
+2026-10-08,Search | Office Chairs,Search,10907,458,583.63,10.29,2490.48
+2026-10-08,Search | Competitors,Search,2752,123,308.58,1.11,577.69
+2026-10-08,PMax | All Products,Performance Max,25309,531,505.55,7.41,3100.56
+2026-10-08,Shopping | Desks,Shopping,15858,174,147.24,1.75,873.23
+2026-10-08,Display | Remarketing,Display,57520,215,92.27,1.07,428.42
+2026-10-09,Search | Brand,Search,2966,843,929.84,54.51,23054.93
+2026-10-09,Search | Standing Desks,Search,12450,755,1406.53,18.87,10028.22
+2026-10-09,Search | Office Chairs,Search,14010,732,1139.12,16.24,4941.08
+2026-10-09,Search | Competitors,Search,3028,120,349.34,1.64,701.15
+2026-10-09,PMax | All Products,Performance Max,21316,427,401.82,6.02,2385.63
+2026-10-09,Shopping | Desks,Shopping,18514,242,191.07,2.78,1419.3
+2026-10-09,Display | Remarketing,Display,65648,265,117.59,0.93,417.0
+2026-10-10,Search | Brand,Search,2378,526,558.29,41.21,18158.96
+2026-10-10,Search | Standing Desks,Search,10356,633,1172.03,16.5,7123.87
+2026-10-10,Search | Office Chairs,Search,8770,455,589.76,10.4,2961.58
+2026-10-10,Search | Competitors,Search,1968,74,201.38,0.89,387.66
+2026-10-10,PMax | All Products,Performance Max,18825,372,354.56,6.65,3055.05
+2026-10-10,Shopping | Desks,Shopping,11699,162,111.75,1.93,848.87
+2026-10-10,Display | Remarketing,Display,56579,215,84.76,0.71,330.1
+2026-10-11,Search | Brand,Search,3049,789,956.83,34.61,13599.69
+2026-10-11,Search | Standing Desks,Search,8115,495,940.79,10.6,5368.53
+2026-10-11,Search | Office Chairs,Search,10088,580,788.86,13.35,4000.43
+2026-10-11,Search | Competitors,Search,2978,126,313.41,1.02,468.99
+2026-10-11,PMax | All Products,Performance Max,19424,426,360.53,5.72,2123.43
+2026-10-11,Shopping | Desks,Shopping,11539,131,110.37,1.42,693.23
+2026-10-11,Display | Remarketing,Display,49772,145,69.42,0.65,299.48
+2026-10-12,Search | Brand,Search,2362,663,749.34,40.13,16396.91
+2026-10-12,Search | Standing Desks,Search,11797,725,1283.74,18.06,8184.51
+2026-10-12,Search | Office Chairs,Search,12521,640,915.19,16.25,4779.2
+2026-10-12,Search | Competitors,Search,5268,208,557.8,2.42,1349.45
+2026-10-12,PMax | All Products,Performance Max,28887,655,570.46,7.02,3091.66
+2026-10-12,Shopping | Desks,Shopping,17785,223,166.52,2.63,1153.65
+2026-10-12,Display | Remarketing,Display,47101,183,88.99,0.65,289.6
+2026-10-13,Search | Brand,Search,2770,590,629.31,50.52,18215.68
+2026-10-13,Search | Standing Desks,Search,11835,673,1278.55,14.76,6767.72
+2026-10-13,Search | Office Chairs,Search,13459,799,1104.55,25.97,7608.83
+2026-10-13,Search | Competitors,Search,4261,142,394.21,1.11,481.13
+2026-10-13,PMax | All Products,Performance Max,27272,633,607.04,8.38,4124.63
+2026-10-13,Shopping | Desks,Shopping,18219,186,146.96,2.22,1260.38
+2026-10-13,Display | Remarketing,Display,65698,297,140.31,0.9,354.04
+2026-10-14,Search | Brand,Search,2714,655,680.58,1.38,602.51
+2026-10-14,Search | Standing Desks,Search,11873,721,1238.45,0.96,490.41
+2026-10-14,Search | Office Chairs,Search,13810,754,883.79,0.06,15.45
+2026-10-14,Search | Competitors,Search,4252,181,498.94,0.12,55.29
+2026-10-14,PMax | All Products,Performance Max,24239,528,486.75,0.06,26.16
+2026-10-14,Shopping | Desks,Shopping,21094,220,169.35,0.06,36.57
+2026-10-14,Display | Remarketing,Display,65713,242,109.48,0.04,16.28
+2026-10-15,Search | Brand,Search,2917,793,832.42,1.0,471.0
+2026-10-15,Search | Standing Desks,Search,9751,597,1235.72,0.18,83.58
+2026-10-15,Search | Office Chairs,Search,10930,653,957.17,0.5,140.54
+2026-10-15,Search | Competitors,Search,3913,124,335.52,0.03,15.24
+2026-10-15,PMax | All Products,Performance Max,28340,543,459.8,0.23,96.37
+2026-10-15,Shopping | Desks,Shopping,14500,177,141.2,0.05,23.81
+2026-10-15,Display | Remarketing,Display,60850,243,111.79,0.01,3.82
+2026-10-16,Search | Brand,Search,2776,655,745.31,2.03,916.96
+2026-10-16,Search | Standing Desks,Search,11275,772,1424.8,0.58,281.42
+2026-10-16,Search | Office Chairs,Search,10889,631,886.53,0.35,108.04
+2026-10-16,Search | Competitors,Search,3998,158,422.44,0.03,15.28
+2026-10-16,PMax | All Products,Performance Max,29029,588,540.21,0.3,132.52
+2026-10-16,Shopping | Desks,Shopping,14781,157,117.23,0.08,40.87
+2026-10-16,Display | Remarketing,Display,71368,276,118.23,0.02,8.19
+2026-10-17,Search | Brand,Search,1772,423,476.92,22.78,10149.03
+2026-10-17,Search | Standing Desks,Search,9665,588,1007.84,13.38,6672.4
+2026-10-17,Search | Office Chairs,Search,8428,461,641.18,10.41,3022.63
+2026-10-17,Search | Competitors,Search,2329,100,271.42,1.16,591.32
+2026-10-17,PMax | All Products,Performance Max,16867,350,352.86,4.76,1777.63
+2026-10-17,Shopping | Desks,Shopping,13848,186,141.5,2.49,1264.39
+2026-10-17,Display | Remarketing,Display,47971,183,70.55,0.81,301.36
+2026-10-18,Search | Brand,Search,2391,576,630.72,46.68,23271.9
+2026-10-18,Search | Standing Desks,Search,9989,656,1200.25,18.87,8767.85
+2026-10-18,Search | Office Chairs,Search,9258,545,706.52,8.99,3067.05
+2026-10-18,Search | Competitors,Search,3783,175,489.64,2.01,836.79
+2026-10-18,PMax | All Products,Performance Max,18732,388,330.38,6.07,2920.83
+2026-10-18,Shopping | Desks,Shopping,12999,187,160.74,2.41,1290.87
+2026-10-18,Display | Remarketing,Display,56382,166,71.81,0.76,313.27
+2026-10-19,Search | Brand,Search,2682,674,762.09,43.94,19055.46
+2026-10-19,Search | Standing Desks,Search,11136,682,1420.13,22.58,11907.29
+2026-10-19,Search | Office Chairs,Search,12698,739,950.47,13.72,4600.04
+2026-10-19,Search | Competitors,Search,3952,154,416.72,1.51,914.47
+2026-10-19,PMax | All Products,Performance Max,24970,565,584.96,8.5,2356.52
+2026-10-19,Shopping | Desks,Shopping,18273,273,179.88,3.88,1977.09
+2026-10-19,Display | Remarketing,Display,45587,173,81.1,0.64,223.15
+2026-10-20,Search | Brand,Search,3287,922,907.19,55.76,24358.91
+2026-10-20,Search | Standing Desks,Search,9606,637,1151.36,16.58,8346.77
+2026-10-20,Search | Office Chairs,Search,12714,720,1042.63,14.86,4448.46
+2026-10-20,PMax | All Products,Performance Max,23899,448,416.64,5.91,2415.4
+2026-10-20,Shopping | Desks,Shopping,13850,176,135.66,2.97,1458.26
+2026-10-20,Display | Remarketing,Display,54483,169,83.71,0.75,288.0
+2026-10-21,Search | Brand,Search,3765,858,988.35,76.51,32943.47
+2026-10-21,Search | Standing Desks,Search,10888,663,1328.87,19.2,9523.32
+2026-10-21,Search | Office Chairs,Search,10796,621,848.19,11.3,3573.86
+2026-10-21,PMax | All Products,Performance Max,16804,401,374.57,5.61,2303.25
+2026-10-21,Shopping | Desks,Shopping,19133,245,196.23,5.21,2697.62
+2026-10-21,Display | Remarketing,Display,62029,172,70.49,0.47,198.04
+2026-10-22,Search | Brand,Search,3575,876,994.59,59.2,20806.13
+2026-10-22,Search | Standing Desks,Search,13101,904,1750.7,25.81,13935.11
+2026-10-22,Search | Office Chairs,Search,9792,468,649.2,10.42,3378.94
+2026-10-22,PMax | All Products,Performance Max,28121,545,510.97,8.08,2470.82
+2026-10-22,Shopping | Desks,Shopping,22594,259,202.22,3.18,1544.69
+2026-10-22,Display | Remarketing,Display,73971,267,125.17,1.06,497.48
+2026-10-23,Search | Brand,Search,4118,1019,1228.58,54.89,22421.02
+2026-10-23,Search | Standing Desks,Search,9519,566,1185.14,16.21,7324.49
+2026-10-23,Search | Office Chairs,Search,11175,638,803.45,14.38,5234.28
+2026-10-23,PMax | All Products,Performance Max,25144,492,423.94,7.81,3755.49
+2026-10-23,Shopping | Desks,Shopping,16318,185,142.29,1.85,1140.03
+2026-10-23,Display | Remarketing,Display,64243,242,105.8,1.02,417.03
+2026-10-24,Search | Brand,Search,2500,644,715.69,37.25,12950.24
+2026-10-24,Search | Standing Desks,Search,9502,615,1095.64,13.1,6621.22
+2026-10-24,Search | Office Chairs,Search,9758,493,710.14,9.01,2603.86
+2026-10-24,PMax | All Products,Performance Max,16144,340,334.03,6.17,2854.79
+2026-10-24,Shopping | Desks,Shopping,14848,192,164.84,2.79,1518.24
+2026-10-24,Display | Remarketing,Display,39843,106,47.63,0.52,249.1
+2026-10-25,Search | Brand,Search,2742,749,797.39,49.02,19374.83
+2026-10-25,Search | Standing Desks,Search,7344,409,757.84,8.45,4674.05
+2026-10-25,Search | Office Chairs,Search,8979,511,687.39,10.62,3330.48
+2026-10-25,PMax | All Products,Performance Max,23114,465,434.55,7.56,3855.48
+2026-10-25,Shopping | Desks,Shopping,16835,228,188.02,2.97,1522.51
+2026-10-25,Display | Remarketing,Display,45668,170,75.23,0.69,265.78
+2026-10-26,Search | Brand,Search,3322,904,1035.19,52.76,23360.69
+2026-10-26,Search | Standing Desks,Search,11932,769,1393.66,19.14,11238.2
+2026-10-26,Search | Office Chairs,Search,16948,848,1136.55,20.92,6436.32
+2026-10-26,PMax | All Products,Performance Max,25138,575,503.6,6.58,3054.07
+2026-10-26,Shopping | Desks,Shopping,17511,221,185.2,1.61,928.07
+2026-10-26,Display | Remarketing,Display,48993,183,103.08,0.49,220.62
+2026-10-27,Search | Brand,Search,2457,643,663.57,44.4,16133.58
+2026-10-27,Search | Standing Desks,Search,13354,791,1593.96,17.81,8741.34
+2026-10-27,Search | Office Chairs,Search,12436,762,1014.41,15.86,5240.33
+2026-10-27,PMax | All Products,Performance Max,24667,494,425.43,6.04,3017.04
+2026-10-27,Shopping | Desks,Shopping,16607,207,163.74,2.28,1184.03
+2026-10-27,Display | Remarketing,Display,57526,206,90.69,0.69,250.19
+2026-10-28,Search | Brand,Search,3139,871,973.32,51.76,23701.1
+2026-10-28,Search | Standing Desks,Search,12390,616,1172.86,11.92,6331.12
+2026-10-28,Search | Office Chairs,Search,13450,766,1114.1,15.61,4483.72
+2026-10-28,PMax | All Products,Performance Max,20111,426,386.87,6.96,2401.24
+2026-10-28,Shopping | Desks,Shopping,17769,246,192.69,2.63,1301.28
+2026-10-28,Display | Remarketing,Display,65252,208,85.19,0.96,400.8
+2026-10-29,Search | Brand,Search,3399,763,797.35,42.59,15869.73
+2026-10-29,Search | Standing Desks,Search,14645,909,1759.26,21.46,9562.03
+2026-10-29,Search | Office Chairs,Search,11948,675,921.22,15.51,5301.0
+2026-10-29,PMax | All Products,Performance Max,25789,608,539.93,7.0,2634.58
+2026-10-29,Shopping | Desks,Shopping,18776,249,230.03,2.54,1590.42
+2026-10-29,Display | Remarketing,Display,51436,168,69.99,0.55,201.37
+2026-10-30,Search | Brand,Search,3363,891,957.38,48.69,21421.99
+2026-10-30,Search | Standing Desks,Search,13048,810,1493.88,19.86,9158.29
+2026-10-30,Search | Office Chairs,Search,11504,769,1137.45,14.18,4001.21
+2026-10-30,PMax | All Products,Performance Max,24120,470,494.27,5.19,1993.61
+2026-10-30,Shopping | Desks,Shopping,16126,199,170.08,2.28,1129.98
+2026-10-30,Display | Remarketing,Display,51485,174,77.53,0.72,330.61
+2026-10-31,Search | Brand,Search,2005,500,475.32,29.27,14208.41
+2026-10-31,Search | Standing Desks,Search,11027,736,1178.71,24.12,11197.39
+2026-10-31,Search | Office Chairs,Search,8727,428,563.64,7.46,2388.14
+2026-10-31,PMax | All Products,Performance Max,20004,407,432.9,6.29,2892.07
+2026-10-31,Shopping | Desks,Shopping,9690,131,92.09,1.49,673.87
+2026-10-31,Display | Remarketing,Display,58769,208,88.7,0.84,271.83

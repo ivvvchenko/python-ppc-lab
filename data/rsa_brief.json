@@ -1,0 +1,21 @@
+{
+  "brand": "DeskNest",
+  "product": "DeskNest Pro electric standing desk",
+  "landing_page": "https://desknest.example/pro-desk",
+  "usps": [
+    "Dual motor, lifts 120 kg",
+    "Whisper-quiet under 45 dB",
+    "10-year warranty",
+    "Free 2-day shipping",
+    "30-night home trial",
+    "4 memory presets"
+  ],
+  "offer": "15% off until December 1",
+  "price_from": "$449",
+  "tone": "confident, practical, no hype",
+  "banned_words": [
+    "best",
+    "#1",
+    "guaranteed"
+  ]
+}

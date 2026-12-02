@@ -1,0 +1,34 @@
+[
+  {
+    "campaign": {
+      "id": "1111",
+      "name": "Search | Brand"
+    },
+    "segments": {
+      "date": "2026-10-01"
+    },
+    "metrics": {
+      "impressions": "3004",
+      "clicks": "713",
+      "costMicros": "402110000",
+      "conversions": 68.4,
+      "conversionsValue": 28728.0
+    }
+  },
+  {
+    "campaign": {
+      "id": "2222",
+      "name": "Search | Standing Desks"
+    },
+    "segments": {
+      "date": "2026-10-01"
+    },
+    "metrics": {
+      "impressions": "11930",
+      "clicks": "751",
+      "costMicros": "1398450000",
+      "conversions": 19.9,
+      "conversionsValue": 9850.5
+    }
+  }
+]
